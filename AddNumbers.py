@@ -12,4 +12,4 @@ try:
     print("Difference:", diff_result)
 
 except ValueError:
-    print("Error: Please enter valid numeric values.")
+    print("Error: Please enter valid numbers")
